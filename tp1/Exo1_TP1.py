@@ -12,6 +12,7 @@ print(type(anglais))
 print(type(info))
 print(type(promotion))
 
+
 m = (info + math + anglais)/3
 print(f"L'étudiant {prenom} {nom} de la promotion {promotion} a une moyenne de {m}")
 
