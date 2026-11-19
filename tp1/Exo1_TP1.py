@@ -1,5 +1,5 @@
-nom = "MAZZIlLI"
-prenom = "Elliot"
+nom = "PERSON"
+prenom = "Paul"
 math = 12
 anglais = 5
 info = 13
